@@ -11,5 +11,5 @@
 | Phục vụ quyết định | <bên dùng và quyết định> |
 
 ```sql
--- trả về tỷ lệ đạt (0–1) hoặc số dòng vi phạm
+-- trả về MỘT số: số dòng vi phạm (chép được vào dq_rules.sql)
 ```
